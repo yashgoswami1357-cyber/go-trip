@@ -1,0 +1,28 @@
+# Node / vendor
+node_modules/
+vendor/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Environment and logs
+.env
+*.log
+
+# Composer / PHP
+vendor/
+
+# Ignore DB credentials or setup files
+db.php
+
+# Build artifacts
+dist/
+build/
+
+# Ignore images if you prefer (optional)
+# images/
